@@ -1,4 +1,5 @@
-## Hi there 👋
+# Becerrica Thiago
+## Estudiante de ingenieria electronica en Haedo
 
 <!--
 **bcrrica/bcrrica** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
